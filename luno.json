@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Speech Experiment Sandbox & DictationDocs Architecture Viewer",
   "type": "luno-web-app",
+  "universalComments": true,
   "entrypoint": {
     "file": "DictationExperiment.js",
     "class": "DictationExperiment",
@@ -21,8 +22,5 @@
     "DictationEngineAdapter.js",
     "DictationWidget.js"
   ],
-  "styles": [],
-  "processedCountSinceCheckpoint": 0,
-  "lastCheckpointTime": "2026-11-08T03:37:10.895Z",
-  "pendingCheckpointDescription": "Clean working tree"
+  "styles": []
 }
